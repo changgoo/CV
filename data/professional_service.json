@@ -15,13 +15,19 @@
         "title": "Coordinator",
         "y1": "2023",
         "y2": "present",
-        "other": "Daily Astro Coffee at Princeton University"
+        "other": "Daily \\href{https://changgoo.github.io/astro-coffee-page/}{Astro Coffee} at Princeton University"
+    },
+    {
+        "title": "Deputy Coordinator",
+        "y1": "2026",
+        "y2": "present",
+        "other": "\\href{https://web.astro.princeton.edu/academic/undergraduate-summer-research-program-usrp}{Undergraduate Summer Research Program}"
     },
     {
         "title": "Organizer",
         "y1": "2026",
         "y2": "",
-        "other": "Unifying Cosmic-Ray Research: Connecting Astroparticle Phenomenology with Advanced Theories, Simulations, and Observations"
+        "other": "\\href{https://pcts.princeton.edu/events/2026/unifying-cosmic-ray-research-connecting-astroparticle-phenomenology-advanced-theories}{Unifying Cosmic-Ray Research}: Connecting Astroparticle Phenomenology with Advanced Theories, Simulations, and Observations, PCTS"
     },
     {
         "title": "Organizer",

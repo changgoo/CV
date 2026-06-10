@@ -1,0 +1,320 @@
+[
+    {
+        "arxiv": "2509.03519",
+        "authors": [
+            "Hix, Ronan N.",
+            "Armillotta, Lucia",
+            "Ostriker, Eve",
+            "Kim, Chang-Goo"
+        ],
+        "citations": 4,
+        "doctype": "article",
+        "doi": "10.3847/1538-4357/ae08b1",
+        "issue": "1",
+        "page": 45,
+        "pub": "The Astrophysical Journal",
+        "pubdate": "2025-11-00",
+        "title": "Dynamically Controlled Transport of GeV Cosmic Rays in Diverse Galactic Environments",
+        "url": "http://adsabs.harvard.edu/abs/2025ApJ...994...45H",
+        "volume": "994",
+        "year": "2025"
+    },
+    {
+        "arxiv": "2411.12809",
+        "authors": [
+            "Guo, Minghao",
+            "Kim, Chang-Goo",
+            "Stone, James M."
+        ],
+        "citations": 11,
+        "doctype": "article",
+        "doi": "10.3847/1538-4357/adeb85",
+        "issue": "1",
+        "page": 49,
+        "pub": "The Astrophysical Journal",
+        "pubdate": "2025-09-00",
+        "title": "Evolution of Supernova Remnants in a Cloudy Multiphase Interstellar Medium",
+        "url": "http://adsabs.harvard.edu/abs/2025ApJ...990...49G",
+        "volume": "990",
+        "year": "2025"
+    },
+    {
+        "arxiv": "2505.22733",
+        "authors": [
+            "Lancaster, Lachlan",
+            "Kim, Chang-Goo",
+            "Kim, Jeong-Gyu",
+            "Ostriker, Eve C.",
+            "Bryan, Greg L."
+        ],
+        "citations": 8,
+        "doctype": "article",
+        "doi": "10.3847/1538-4357/ade66c",
+        "issue": "1",
+        "page": 43,
+        "pub": "The Astrophysical Journal",
+        "pubdate": "2025-08-00",
+        "title": "The Coevolution of Stellar Wind-blown Bubbles and Photoionized Gas. II. 3D RMHD Simulations and Tests of Semianalytic Models",
+        "url": "http://adsabs.harvard.edu/abs/2025ApJ...989...43L",
+        "volume": "989",
+        "year": "2025"
+    },
+    {
+        "arxiv": "2505.22730",
+        "authors": [
+            "Lancaster, Lachlan",
+            "Kim, Jeong-Gyu",
+            "Bryan, Greg L.",
+            "Menon, Shyam H.",
+            "Ostriker, Eve C.",
+            "Kim, Chang-Goo"
+        ],
+        "citations": 7,
+        "doctype": "article",
+        "doi": "10.3847/1538-4357/ade66b",
+        "issue": "1",
+        "page": 42,
+        "pub": "The Astrophysical Journal",
+        "pubdate": "2025-08-00",
+        "title": "The Coevolution of Stellar Wind-blown Bubbles and Photoionized Gas. I. Physical Principles and a Semianalytic Model",
+        "url": "http://adsabs.harvard.edu/abs/2025ApJ...989...42L",
+        "volume": "989",
+        "year": "2025"
+    },
+    {
+        "arxiv": "2409.05958",
+        "authors": [
+            "Linzer, Nora B.",
+            "Kim, Jeong-Gyu",
+            "Kim, Chang-Goo",
+            "Ostriker, Eve C."
+        ],
+        "citations": 11,
+        "doctype": "article",
+        "doi": "10.3847/1538-4357/ad7733",
+        "issue": "2",
+        "page": 173,
+        "pub": "The Astrophysical Journal",
+        "pubdate": "2024-11-00",
+        "title": "Ultraviolet Radiation Fields in Star-forming Disk Galaxies: Numerical Simulations with TIGRESS-NCR",
+        "url": "http://adsabs.harvard.edu/abs/2024ApJ...975..173L",
+        "volume": "975",
+        "year": "2024"
+    },
+    {
+        "arxiv": "2404.15396",
+        "authors": [
+            "Diesing, Rebecca",
+            "Guo, Minghao",
+            "Kim, Chang-Goo",
+            "Stone, James",
+            "Caprioli, Damiano"
+        ],
+        "citations": 7,
+        "doctype": "article",
+        "doi": "10.3847/1538-4357/ad74f0",
+        "issue": "2",
+        "page": 201,
+        "pub": "The Astrophysical Journal",
+        "pubdate": "2024-10-00",
+        "title": "Nonthermal Signatures of Radiative Supernova Remnants",
+        "url": "http://adsabs.harvard.edu/abs/2024ApJ...974..201D",
+        "volume": "974",
+        "year": "2024"
+    },
+    {
+        "arxiv": "2405.11711",
+        "authors": [
+            "Guo, Minghao",
+            "Stone, James M.",
+            "Quataert, Eliot",
+            "Kim, Chang-Goo"
+        ],
+        "citations": 51,
+        "doctype": "article",
+        "doi": "10.3847/1538-4357/ad5fe7",
+        "issue": "2",
+        "page": 141,
+        "pub": "The Astrophysical Journal",
+        "pubdate": "2024-10-00",
+        "title": "Magnetized Accretion onto and Feedback from Supermassive Black Holes in Elliptical Galaxies",
+        "url": "http://adsabs.harvard.edu/abs/2024ApJ...973..141G",
+        "volume": "973",
+        "year": "2024"
+    },
+    {
+        "arxiv": "2405.19227",
+        "authors": [
+            "Kim, Chang-Goo",
+            "Ostriker, Eve C.",
+            "Kim, Jeong-Gyu",
+            "Gong, Munan",
+            "Bryan, Greg L.",
+            "Fielding, Drummond B.",
+            "Hassan, Sultan",
+            "Ho, Matthew",
+            "Jeffreson, Sarah M. R.",
+            "Somerville, Rachel S.",
+            "Steinwandel, Ulrich P."
+        ],
+        "citations": 19,
+        "doctype": "article",
+        "doi": "10.3847/1538-4357/ad59ab",
+        "issue": "1",
+        "page": 67,
+        "pub": "The Astrophysical Journal",
+        "pubdate": "2024-09-00",
+        "title": "Metallicity Dependence of Pressure-regulated Feedback-modulated Star Formation in the TIGRESS-NCR Simulation Suite",
+        "url": "http://adsabs.harvard.edu/abs/2024ApJ...972...67K",
+        "volume": "972",
+        "year": "2024"
+    },
+    {
+        "arxiv": "2405.02396",
+        "authors": [
+            "Lancaster, Lachlan",
+            "Ostriker, Eve C.",
+            "Kim, Chang-Goo",
+            "Kim, Jeong-Gyu",
+            "Bryan, Greg L."
+        ],
+        "citations": 28,
+        "doctype": "article",
+        "doi": "10.3847/1538-4357/ad47f6",
+        "issue": "1",
+        "page": 18,
+        "pub": "The Astrophysical Journal",
+        "pubdate": "2024-07-00",
+        "title": "Geometry, Dissipation, Cooling, and the Dynamical Evolution of Wind-blown Bubbles",
+        "url": "http://adsabs.harvard.edu/abs/2024ApJ...970...18L",
+        "volume": "970",
+        "year": "2024"
+    },
+    {
+        "arxiv": "2401.04169",
+        "authors": [
+            "Armillotta, Lucia",
+            "Ostriker, Eve C.",
+            "Kim, Chang-Goo",
+            "Jiang, Yan-Fei"
+        ],
+        "citations": 37,
+        "doctype": "article",
+        "doi": "10.3847/1538-4357/ad1e5c",
+        "issue": "1",
+        "page": 99,
+        "pub": "The Astrophysical Journal",
+        "pubdate": "2024-03-00",
+        "title": "Cosmic-Ray Acceleration of Galactic Outflows in Multiphase Gas",
+        "url": "http://adsabs.harvard.edu/abs/2024ApJ...964...99A",
+        "volume": "964",
+        "year": "2024"
+    },
+    {
+        "arxiv": "2212.03898",
+        "authors": [
+            "Steinwandel, Ulrich P.",
+            "Kim, Chang-Goo",
+            "Bryan, Greg L.",
+            "Ostriker, Eve C.",
+            "Somerville, Rachel S.",
+            "Fielding, Drummond B."
+        ],
+        "citations": 54,
+        "doctype": "article",
+        "doi": "10.3847/1538-4357/ad09e1",
+        "issue": "2",
+        "page": 100,
+        "pub": "The Astrophysical Journal",
+        "pubdate": "2024-01-00",
+        "title": "The Structure and Composition of Multiphase Galactic Winds in a Large Magellanic Cloud Mass Simulated Galaxy",
+        "url": "http://adsabs.harvard.edu/abs/2024ApJ...960..100S",
+        "volume": "960",
+        "year": "2024"
+    },
+    {
+        "arxiv": "2305.04965",
+        "authors": [
+            "Gong, Munan",
+            "Ho, Ka Wai",
+            "Stone, James M.",
+            "Ostriker, Eve C.",
+            "Caselli, Paola",
+            "Grassi, Tommaso",
+            "Kim, Chang-Goo",
+            "Kim, Jeong-Gyu",
+            "Halevi, Goni"
+        ],
+        "citations": 8,
+        "doctype": "article",
+        "doi": "10.3847/1538-4365/aceaf9",
+        "issue": "2",
+        "page": 42,
+        "pub": "The Astrophysical Journal Supplement Series",
+        "pubdate": "2023-10-00",
+        "title": "Implementation of Chemistry in the Athena++ Code",
+        "url": "http://adsabs.harvard.edu/abs/2023ApJS..268...42G",
+        "volume": "268",
+        "year": "2023"
+    },
+    {
+        "arxiv": "2303.04206",
+        "authors": [
+            "Moon, Sanghyuk",
+            "Kim, Woong-Tae",
+            "Kim, Chang-Goo",
+            "Ostriker, Eve C."
+        ],
+        "citations": 15,
+        "doctype": "article",
+        "doi": "10.3847/1538-4357/acc250",
+        "issue": "2",
+        "page": 114,
+        "pub": "The Astrophysical Journal",
+        "pubdate": "2023-04-00",
+        "title": "Effects of Magnetic Fields on Gas Dynamics and Star Formation in Nuclear Rings",
+        "url": "http://adsabs.harvard.edu/abs/2023ApJ...946..114M",
+        "volume": "946",
+        "year": "2023"
+    },
+    {
+        "arxiv": "2211.13293",
+        "authors": [
+            "Kim, Chang-Goo",
+            "Kim, Jeong-Gyu",
+            "Gong, Munan",
+            "Ostriker, Eve C."
+        ],
+        "citations": 68,
+        "doctype": "article",
+        "doi": "10.3847/1538-4357/acbd3a",
+        "issue": "1",
+        "page": 3,
+        "pub": "The Astrophysical Journal",
+        "pubdate": "2023-03-00",
+        "title": "Introducing TIGRESS-NCR. I. Coregulation of the Multiphase Interstellar Medium and Star Formation Rates",
+        "url": "http://adsabs.harvard.edu/abs/2023ApJ...946....3K",
+        "volume": "946",
+        "year": "2023"
+    },
+    {
+        "arxiv": "2209.05500",
+        "authors": [
+            "Kado-Fong, Erin",
+            "Kim, Chang-Goo",
+            "Greene, Jenny E.",
+            "Lancaster, Lachlan"
+        ],
+        "citations": 17,
+        "doctype": "article",
+        "doi": "10.3847/1538-4357/ac9673",
+        "issue": "2",
+        "page": 101,
+        "pub": "The Astrophysical Journal",
+        "pubdate": "2022-11-00",
+        "title": "Ultra-diffuse Galaxies as Extreme Star-forming Environments. II. Star Formation and Pressure Balance in H I-rich UDGs",
+        "url": "http://adsabs.harvard.edu/abs/2022ApJ...939..101K",
+        "volume": "939",
+        "year": "2022"
+    }
+]
