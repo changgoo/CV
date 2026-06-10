@@ -124,8 +124,8 @@ def build_row(i, pub):
 def main():
     repo_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     pubs_path = os.path.join(repo_root, "data", "pubs.json")
-    template_path = os.path.join(repo_root, "sample.xlsx")
-    output_path = os.path.join(repo_root, "pubs_filled.xlsx")
+    template_path = os.path.join(repo_root, "xlsx", "sample.xlsx")
+    output_path = os.path.join(repo_root, "xlsx", "pubs_filled.xlsx")
 
     with open(pubs_path) as f:
         pubs = json.load(f)

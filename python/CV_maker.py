@@ -195,7 +195,7 @@ def create_CV():
             'research_advising',
             'teaching',
             'computing_time_allocations',
-            'observing_proposals',
+            #'observing_proposals',
             'scientific_collaboration_teams',
             'professional_service',
             'references'
@@ -223,7 +223,7 @@ def create_CV_pub():
             'research_advising',
             'teaching',
             'computing_time_allocations',
-            'observing_proposals',
+            # 'observing_proposals',
             'scientific_collaboration_teams',
             'professional_service',
             'references'
