@@ -18,6 +18,14 @@ students = {
     "guo": slice(2020, 2025),
     "linzer": slice(2020, 2025),
     "hix": slice(2024, 2030),
+    "desire": slice(2024, 2030),
+}
+
+# Preprints (by first-author surname, lowercase) to leave out of "Papers Under Review"
+PREPRINT_SKIP = ["kraft", "sarbadhicary", "rybarczyk"]
+# Status shown after a preprint; anything not listed defaults to "ApJ accepted"
+PREPRINT_STATUS = {
+    "desire": "submitted to MNRAS",
 }
 
 _JOURNAL_MAP = {
@@ -238,14 +246,17 @@ def get_paper_items(papers, periods=None, verbose=False):
             #     entry += ", ApJ in press"
             #     is_preprint = False
 
-            if "kraft" in paper["authors"][0].lower():
+            first_author = paper["authors"][0].lower()
+            # skip preprints that are superseded or should not be listed
+            if any(name in first_author for name in PREPRINT_SKIP):
                 continue
-            else:
-                entry += ", ApJ accepted"
+            status = next(
+                (st for name, st in PREPRINT_STATUS.items() if name in first_author),
+                "ApJ accepted",
+            )
+            entry += ", " + status
 
         if is_preprint:
-            if "sarbadhicary" in paper["authors"][0].lower():
-                continue
             preprints.append(entry)
         else:
             if is_abstract:
