@@ -54,7 +54,7 @@ def get_text(item, data, notitle=False):
               ]:
     iselem = True
   if isref:
-    text_format = [r"{{\small {{\bf Prof. {d[name]}}}",
+    text_format = [r"{{\small {{\bf {d[name]}}}",
             r"\url{{{d[email]}}}\\",
             # r"{d[phone]}\\",
             # r"{d[title]}, ",
@@ -115,6 +115,15 @@ def add_item(item,fp,notitle=False):
     text = get_text(item, d, notitle=notitle)
     fp.write(text)
     fp.write('\n')
+  if item == 'references':
+    extras = [d for d in data if d['type'] == 'extra']
+    if extras:
+      # name (linked to email) + short institution ('inst', else affiliation
+      # without the leading department)
+      refs = ["\\href{{mailto:{}}}{{{}}} ({})".format(
+                d['email'], d['name'], d.get('inst', d['affil'].split(', ', 1)[-1]))
+              for d in extras]
+      fp.write(r"{\small {\bf Additional references:} " + ", ".join(refs) + "}\n")
 
 def add_pubheader(fp,header=False, talk=False):
   texts = []
