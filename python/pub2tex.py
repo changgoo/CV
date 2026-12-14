@@ -24,6 +24,7 @@ _JOURNAL_MAP = {
     "ArXiv e-prints": "ArXiv",
     "The Astronomical Journal": "\\aj",
     "The Astrophysical Journal": "\\apj",
+    "The Astrophysical Journal Letters": "\\apjl",
     "The Astrophysical Journal Supplement Series": "\\apjs",
     "Astronomy and Astrophysics": "\\aanda",
     "Galaxies": "MDPI: galaxies",

@@ -1,6 +1,38 @@
 [
     {
         "talk": "Seminar",
+        "y1": "11/2026",
+        "y2": "None",
+        "title": "From Resolved ISM Physics to Galaxy Formation Models: Star Formation, Winds, and Cosmic Rays",
+        "conf": "Canadian Institute for Theoretical Astrophysics",
+        "venue": "Toronto, Canada"
+    },
+    {
+        "talk": "Invited Talk",
+        "y1": "10/2026",
+        "y2": "None",
+        "title": "Multiphase Outflows in Varying Environments and Physics",
+        "conf": "Everything FLOWS: from Cosmic Infall to Galactic Fountains",
+        "venue": "Groningen, The Netherlands"
+    },
+    {
+        "talk": "Seminar",
+        "y1": "10/2026",
+        "y2": "None",
+        "title": "Keeping the Interstellar Medium Alive: Stellar Feedback, Energy Flow, and Self-Regulated Star Formation",
+        "conf": "University of Kentucky",
+        "venue": "Lexington, KY"
+    },
+    {
+        "talk": "Invited Talk",
+        "y1": "08/2026",
+        "y2": "None",
+        "title": "Tour de TIGRESS: From Multiphysics Interstellar Medium Simulations to Galaxy Formation",
+        "conf": "XXXVII IUPAP Conference on Computational Physics (CCP2026)",
+        "venue": "Seoul, Korea"
+    },
+    {
+        "talk": "Seminar",
         "y1": "10/2025",
         "y2": "None",
         "title": "Supernova Feedback: Star Formation Rates, Outflows, and Turbulence",

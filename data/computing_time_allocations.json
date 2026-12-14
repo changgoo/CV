@@ -1,8 +1,14 @@
 [
     {
-        "title": "18M CPU hrs (640k SBUs)",
+        "title": "25M CPU hrs (of 82M total)",
+        "y1": "2024",
+        "y2": "2027",
+        "other": "ACCESS Maximize (Purdue Anvil), Learning the Universe Collaboration (PI: Greg Bryan)"
+    },
+    {
+        "title": "24M CPU hrs (858k SBUs)",
         "y1": "2022",
-        "y2": "2026",
+        "y2": "2027",
         "other": "NASA HECC, ({\\bf PI: Chang-Goo Kim})"
     },
     {

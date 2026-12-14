@@ -1,5 +1,29 @@
 [
     {
+        "arxiv": "2605.26238",
+        "authors": [
+            "Kim, Chang-Goo",
+            "Armillotta, Lucia",
+            "Ostriker, Eve C.",
+            "Moon, Sanghyuk",
+            "Lancaster, Lachlan",
+            "Kim, Jeong-Gyu",
+            "Linzer, Nora B.",
+            "Hix, Ronan N."
+        ],
+        "citations": 6,
+        "doctype": "article",
+        "doi": "10.3847/1538-4357/ae76d6",
+        "issue": "2",
+        "page": 123,
+        "pub": "The Astrophysical Journal",
+        "pubdate": "2026-08-00",
+        "title": "Cosmic-Ray Feedback in Galactic Disks: Star Formation, Cosmic-Ray Transport, and Multiphase Outflows in TIGRESS++ Simulations",
+        "url": "http://adsabs.harvard.edu/abs/2026ApJ..1006..123K",
+        "volume": "1006",
+        "year": "2026"
+    },
+    {
         "arxiv": "2509.03519",
         "authors": [
             "Hix, Ronan N.",
@@ -7,7 +31,7 @@
             "Ostriker, Eve",
             "Kim, Chang-Goo"
         ],
-        "citations": 4,
+        "citations": 5,
         "doctype": "article",
         "doi": "10.3847/1538-4357/ae08b1",
         "issue": "1",
@@ -26,7 +50,7 @@
             "Kim, Chang-Goo",
             "Stone, James M."
         ],
-        "citations": 11,
+        "citations": 16,
         "doctype": "article",
         "doi": "10.3847/1538-4357/adeb85",
         "issue": "1",
@@ -47,7 +71,7 @@
             "Ostriker, Eve C.",
             "Bryan, Greg L."
         ],
-        "citations": 8,
+        "citations": 13,
         "doctype": "article",
         "doi": "10.3847/1538-4357/ade66c",
         "issue": "1",
@@ -69,7 +93,7 @@
             "Ostriker, Eve C.",
             "Kim, Chang-Goo"
         ],
-        "citations": 7,
+        "citations": 9,
         "doctype": "article",
         "doi": "10.3847/1538-4357/ade66b",
         "issue": "1",
@@ -89,7 +113,7 @@
             "Kim, Chang-Goo",
             "Ostriker, Eve C."
         ],
-        "citations": 11,
+        "citations": 12,
         "doctype": "article",
         "doi": "10.3847/1538-4357/ad7733",
         "issue": "2",
@@ -110,7 +134,7 @@
             "Stone, James",
             "Caprioli, Damiano"
         ],
-        "citations": 7,
+        "citations": 9,
         "doctype": "article",
         "doi": "10.3847/1538-4357/ad74f0",
         "issue": "2",
@@ -130,7 +154,7 @@
             "Quataert, Eliot",
             "Kim, Chang-Goo"
         ],
-        "citations": 51,
+        "citations": 63,
         "doctype": "article",
         "doi": "10.3847/1538-4357/ad5fe7",
         "issue": "2",
@@ -157,7 +181,7 @@
             "Somerville, Rachel S.",
             "Steinwandel, Ulrich P."
         ],
-        "citations": 19,
+        "citations": 23,
         "doctype": "article",
         "doi": "10.3847/1538-4357/ad59ab",
         "issue": "1",
@@ -178,7 +202,7 @@
             "Kim, Jeong-Gyu",
             "Bryan, Greg L."
         ],
-        "citations": 28,
+        "citations": 37,
         "doctype": "article",
         "doi": "10.3847/1538-4357/ad47f6",
         "issue": "1",
@@ -198,7 +222,7 @@
             "Kim, Chang-Goo",
             "Jiang, Yan-Fei"
         ],
-        "citations": 37,
+        "citations": 45,
         "doctype": "article",
         "doi": "10.3847/1538-4357/ad1e5c",
         "issue": "1",
@@ -220,7 +244,7 @@
             "Somerville, Rachel S.",
             "Fielding, Drummond B."
         ],
-        "citations": 54,
+        "citations": 59,
         "doctype": "article",
         "doi": "10.3847/1538-4357/ad09e1",
         "issue": "2",
@@ -245,7 +269,7 @@
             "Kim, Jeong-Gyu",
             "Halevi, Goni"
         ],
-        "citations": 8,
+        "citations": 12,
         "doctype": "article",
         "doi": "10.3847/1538-4365/aceaf9",
         "issue": "2",
@@ -265,7 +289,7 @@
             "Kim, Chang-Goo",
             "Ostriker, Eve C."
         ],
-        "citations": 15,
+        "citations": 19,
         "doctype": "article",
         "doi": "10.3847/1538-4357/acc250",
         "issue": "2",
@@ -285,7 +309,7 @@
             "Gong, Munan",
             "Ostriker, Eve C."
         ],
-        "citations": 68,
+        "citations": 79,
         "doctype": "article",
         "doi": "10.3847/1538-4357/acbd3a",
         "issue": "1",
@@ -305,7 +329,7 @@
             "Greene, Jenny E.",
             "Lancaster, Lachlan"
         ],
-        "citations": 17,
+        "citations": 21,
         "doctype": "article",
         "doi": "10.3847/1538-4357/ac9673",
         "issue": "2",
