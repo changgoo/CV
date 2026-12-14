@@ -155,6 +155,10 @@ def filter_papers(pubs, skip=True):
         if "astropy problem" in p["title"].lower():
             continue
 
+        # skip errata / corrections to published papers
+        if re.match(r"^(correction to|erratum|corrigendum)", p["title"].strip().lower()):
+            continue
+
         filtered.append(p)
 
     return filtered
